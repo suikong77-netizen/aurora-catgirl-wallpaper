@@ -1,12 +1,12 @@
-# 极光猫娘 · Aurora Catgirl
+# Gemini 猫娘 · Antigravity 4K 循环动态壁纸
 
 湖上是蓝紫色的极光，掌心上方悬着一颗星。看一会儿，她会眨一下眼，长发也会轻轻拂动。
 
-这是一段为 **Antigravity 聊天窗口**调过的 10 秒循环壁纸。深蓝的夜景衬得住对话文字，停下来时，仍能看到人物、星环和湖面的微光。
+这是一段为 **Antigravity（反重力）聊天窗口**调过的 **Gemini 猫娘动态壁纸**。深蓝的夜景衬得住对话文字，停下来时，仍能看到人物、星环和湖面的微光。**4K · 30 帧 · 10 秒循环**，也提供 1080p 版。
 
-A quiet aurora over a lake, a star suspended above her palm, and a ten-second loop tuned for Antigravity chat.
+A 4K looping Gemini Catgirl live wallpaper for Antigravity chat. A quiet aurora washes over the lake as a star hovers above her palm.
 
-![极光、湖面，以及托着星体的猫娘](preview.gif)
+![Gemini 猫娘在极光下托着星体的循环动态壁纸预览](preview.gif)
 
 ## 下载 · Download
 
@@ -29,4 +29,4 @@ In Obsidian Prism settings, enable **Custom Static / Video Wallpaper (Beta)**, s
 
 ## 制作 · Making of
 
-AI 辅助生成画面和动作，用正放、倒放拼接成循环。这个项目独立于 Antigravity 和 Obsidian Prism。
+这是 Gemini 猫娘的同人壁纸。画面和动作由 AI 辅助生成，用正放、倒放拼接成循环。项目独立于 Google、Antigravity 和 Obsidian Prism。
